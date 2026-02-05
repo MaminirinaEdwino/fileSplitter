@@ -1,6 +1,10 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+
+	"github.com.MaminirinaEdwino/filesplitter/cmd"
+)
 
 func main() {
 	fmt.Println(`
@@ -12,4 +16,6 @@ func main() {
                                   |_|
 `)
 
+	filename := "texte.txt"
+	cmd.SplitFile(filename, 105)
 }
